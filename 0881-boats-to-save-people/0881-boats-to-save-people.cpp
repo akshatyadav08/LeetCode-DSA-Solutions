@@ -1,39 +1,25 @@
+
 class Solution {
 public:
     int numRescueBoats(vector<int>& people, int limit) {
 
+        sort(people.begin(), people.end());
 
-        sort(people.begin() , people.end());
+        int left = 0;
+        int right = people.size() - 1;
 
+        int boats = 0;
 
-        int total = 0 ; 
-        int ans = 0; 
-       
+        while (left <= right) {
 
-        int p1 = 0 ;
-        int p2 = people.size() - 1;
-
-        while(p1 < p2 ){
-
-            total = people[p1]+people[p2];
-
-            if(total > limit){
-                ans++;
-                p2--; 
+            if (people[left] + people[right] <= limit) {
+                left++;
             }
-            
-              else{  
-                ans++;
-                p1++;
-                p2--;
-              }
-            
 
+            right--;
+            boats++;
         }
 
-        
-
-        return (p1 == p2 )? ans+1:ans;
-        
+        return boats;
     }
 };
