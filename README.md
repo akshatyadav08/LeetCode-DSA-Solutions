@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0713-subarray-product-less-than-k](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0713-subarray-product-less-than-k) |
 | [0881-boats-to-save-people](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0881-boats-to-save-people) |
+| [0948-bag-of-tokens](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0948-bag-of-tokens) |
 | [0977-squares-of-a-sorted-array](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1014-best-sightseeing-pair](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1014-best-sightseeing-pair) |
 | [1288-remove-covered-intervals](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1288-remove-covered-intervals) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0881-boats-to-save-people](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0881-boats-to-save-people) |
+| [0948-bag-of-tokens](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0948-bag-of-tokens) |
 | [0977-squares-of-a-sorted-array](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1288-remove-covered-intervals](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1288-remove-covered-intervals) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
@@ -68,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0763-partition-labels](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0763-partition-labels) |
 | [0881-boats-to-save-people](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0881-boats-to-save-people) |
+| [0948-bag-of-tokens](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0948-bag-of-tokens) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Two Pointers
 |  |
@@ -80,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0763-partition-labels](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0763-partition-labels) |
 | [0881-boats-to-save-people](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0881-boats-to-save-people) |
+| [0948-bag-of-tokens](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0948-bag-of-tokens) |
 | [0977-squares-of-a-sorted-array](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Heap (Priority Queue)
