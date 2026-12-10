@@ -45,11 +45,7 @@ public:
                 p2++;
              }
 
-            //  if(name[p1] == typed[p2]){
-            //     p1++;
-            //     p2++;
-            //  }
-
+           
             if(name[p1] != typed[p2]){
                return false;
              }
