@@ -34,8 +34,8 @@ public:
 
         while(p1<name.size() && p2 < typed.size()){
 
-            char  a = name[p1];
-            char b = typed[p2];
+            // char  a = name[p1];
+            // char b = typed[p2];
             if(name[p1] == typed[p2]){
                 p1++;
                 p2++;
