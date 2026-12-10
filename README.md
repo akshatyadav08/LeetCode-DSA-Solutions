@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0611-valid-triangle-number](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0611-valid-triangle-number) |
 | [0763-partition-labels](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0763-partition-labels) |
 | [0881-boats-to-save-people](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0881-boats-to-save-people) |
+| [0925-long-pressed-name](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0925-long-pressed-name) |
 | [0948-bag-of-tokens](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0948-bag-of-tokens) |
 | [0977-squares-of-a-sorted-array](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0763-partition-labels](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0763-partition-labels) |
+| [0925-long-pressed-name](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0925-long-pressed-name) |
 ## Divide and Conquer
 |  |
 | ------- |
