@@ -109,7 +109,7 @@ public:
         int total_water = 0;
 
         // Calculate trapped water
-        for(int i = 0; i < n-1; i++) {
+        for(int i = 1; i < n-1; i++) {
 
             if(min(left[i], right[i]) > height[i]) {
 
