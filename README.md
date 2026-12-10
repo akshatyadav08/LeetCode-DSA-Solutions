@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1014-best-sightseeing-pair](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1014-best-sightseeing-pair) |
 | [1288-remove-covered-intervals](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1288-remove-covered-intervals) |
 | [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1450-number-of-students-doing-homework-at-a-given-time) |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Binary Search
 |  |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0948-bag-of-tokens](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0948-bag-of-tokens) |
 | [0977-squares-of-a-sorted-array](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1288-remove-covered-intervals](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1288-remove-covered-intervals) |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Quicksort
 |  |
@@ -71,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0763-partition-labels](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0763-partition-labels) |
 | [0881-boats-to-save-people](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0881-boats-to-save-people) |
 | [0948-bag-of-tokens](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0948-bag-of-tokens) |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Two Pointers
 |  |
@@ -85,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0881-boats-to-save-people) |
 | [0948-bag-of-tokens](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0948-bag-of-tokens) |
 | [0977-squares-of-a-sorted-array](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Heap (Priority Queue)
 |  |
