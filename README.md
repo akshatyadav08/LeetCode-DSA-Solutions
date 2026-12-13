@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1288-remove-covered-intervals](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1288-remove-covered-intervals) |
 | [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1450-number-of-students-doing-homework-at-a-given-time) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
+| [1913-maximum-product-difference-between-two-pairs](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Binary Search
 |  |
@@ -71,11 +72,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1200-minimum-absolute-difference](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1200-minimum-absolute-difference) |
 | [1288-remove-covered-intervals](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1288-remove-covered-intervals) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
+| [1913-maximum-product-difference-between-two-pairs](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Quicksort
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0056-merge-intervals) |
+| [1913-maximum-product-difference-between-two-pairs](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1913-maximum-product-difference-between-two-pairs) |
 ## Greedy
 |  |
 | ------- |
