@@ -180,4 +180,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0844-backspace-string-compare](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0844-backspace-string-compare) |
+## Math
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0050-powx-n) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
