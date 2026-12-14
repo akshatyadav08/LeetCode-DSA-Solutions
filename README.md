@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0057-insert-interval) |
 | [0078-subsets](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0078-subsets) |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0218-the-skyline-problem](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0218-the-skyline-problem) |
 | [0349-intersection-of-two-arrays](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0349-intersection-of-two-arrays) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0018-4sum) |
 | [0042-trapping-rain-water](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0042-trapping-rain-water) |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0125-valid-palindrome](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0345-reverse-vowels-of-a-string](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0345-reverse-vowels-of-a-string) |
