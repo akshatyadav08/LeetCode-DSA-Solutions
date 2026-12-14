@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0042-trapping-rain-water) |
 | [0056-merge-intervals](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0057-insert-interval) |
+| [0078-subsets](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0078-subsets) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0218-the-skyline-problem](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0218-the-skyline-problem) |
 | [0349-intersection-of-two-arrays](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0349-intersection-of-two-arrays) |
@@ -190,4 +191,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0050-powx-n](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0050-powx-n) |
 | [1922-count-good-numbers](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1922-count-good-numbers) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
