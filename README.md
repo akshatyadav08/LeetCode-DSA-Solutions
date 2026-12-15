@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0042-trapping-rain-water) |
 | [0435-non-overlapping-intervals](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0435-non-overlapping-intervals) |
 | [1014-best-sightseeing-pair](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1014-best-sightseeing-pair) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0008-string-to-integer-atoi) |
+| [0022-generate-parentheses](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0022-generate-parentheses) |
 | [0125-valid-palindrome](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0125-valid-palindrome) |
 | [0345-reverse-vowels-of-a-string](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0680-valid-palindrome-ii](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0680-valid-palindrome-ii) |
@@ -198,9 +200,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0078-subsets) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0078-subsets](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0078-subsets) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
