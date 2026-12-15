@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0042-trapping-rain-water) |
 | [0056-merge-intervals](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0057-insert-interval) |
+| [0075-sort-colors](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0018-4sum) |
 | [0056-merge-intervals](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0075-sort-colors) |
 | [0218-the-skyline-problem](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0218-the-skyline-problem) |
 | [0349-intersection-of-two-arrays](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -85,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0075-sort-colors) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1913-maximum-product-difference-between-two-pairs) |
 ## Greedy
 |  |
@@ -108,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0018-4sum) |
 | [0027-remove-element](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0042-trapping-rain-water) |
+| [0075-sort-colors](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0125-valid-palindrome](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -212,4 +216,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0022-generate-parentheses) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
