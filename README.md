@@ -158,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0844-backspace-string-compare) |
 | [0917-reverse-only-letters](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0917-reverse-only-letters) |
 | [0925-long-pressed-name](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0925-long-pressed-name) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -211,11 +212,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0078-subsets) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0078-subsets](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0078-subsets) |
 | [0287-find-the-duplicate-number](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0287-find-the-duplicate-number) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Bracket Sequences
 |  |
 | ------- |
