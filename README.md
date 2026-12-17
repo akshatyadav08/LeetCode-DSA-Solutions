@@ -192,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0042-trapping-rain-water) |
+| [0094-binary-tree-inorder-traversal](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0844-backspace-string-compare](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0844-backspace-string-compare) |
 ## Monotonic Stack
 |  |
@@ -241,4 +242,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0202-happy-number](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0287-find-the-duplicate-number) |
+## Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
+## Depth-First Search
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
 <!---LeetCode Topics End-->
