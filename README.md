@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0611-valid-triangle-number](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0611-valid-triangle-number) |
+| [0645-set-mismatch](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0713-subarray-product-less-than-k) |
 | [0881-boats-to-save-people](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0881-boats-to-save-people) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0611-valid-triangle-number](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0611-valid-triangle-number) |
+| [0645-set-mismatch](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0645-set-mismatch) |
 | [0881-boats-to-save-people](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0922-sort-array-by-parity-ii) |
@@ -175,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0645-set-mismatch](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0645-set-mismatch) |
 | [0763-partition-labels](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0763-partition-labels) |
 ## String
 |  |
@@ -257,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0078-subsets) |
 | [0268-missing-number](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0287-find-the-duplicate-number) |
+| [0645-set-mismatch](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0645-set-mismatch) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Bracket Sequences
 |  |
