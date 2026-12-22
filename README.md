@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0218-the-skyline-problem](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0218-the-skyline-problem) |
+| [0268-missing-number](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0349-intersection-of-two-arrays) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0075-sort-colors) |
 | [0218-the-skyline-problem](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0218-the-skyline-problem) |
+| [0268-missing-number](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0435-non-overlapping-intervals](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0435-non-overlapping-intervals) |
@@ -167,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0202-happy-number](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0202-happy-number) |
+| [0268-missing-number](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -234,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0050-powx-n](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0050-powx-n) |
 | [0202-happy-number](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0202-happy-number) |
+| [0268-missing-number](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0268-missing-number) |
 | [1922-count-good-numbers](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1922-count-good-numbers) |
 ## Recursion
 |  |
@@ -250,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0078-subsets) |
+| [0268-missing-number](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Bracket Sequences
