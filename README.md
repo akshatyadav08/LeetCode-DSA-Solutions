@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+| [2460-apply-operations-to-an-array](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/2460-apply-operations-to-an-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+| [2460-apply-operations-to-an-array](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/2460-apply-operations-to-an-array) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -221,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0844-backspace-string-compare](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0844-backspace-string-compare) |
+| [2460-apply-operations-to-an-array](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/2460-apply-operations-to-an-array) |
 ## Math
 |  |
 | ------- |
