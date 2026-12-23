@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0713-subarray-product-less-than-k) |
 | [0881-boats-to-save-people](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0881-boats-to-save-people) |
+| [0896-monotonic-array](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0896-monotonic-array) |
 | [0905-sort-array-by-parity](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0922-sort-array-by-parity-ii) |
 | [0948-bag-of-tokens](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0948-bag-of-tokens) |
