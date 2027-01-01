@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0986-interval-list-intersections](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0986-interval-list-intersections) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1014-best-sightseeing-pair](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1014-best-sightseeing-pair) |
+| [1020-number-of-enclaves](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1020-number-of-enclaves) |
 | [1089-duplicate-zeros](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1089-duplicate-zeros) |
 | [1200-minimum-absolute-difference](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1200-minimum-absolute-difference) |
 | [1288-remove-covered-intervals](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1288-remove-covered-intervals) |
@@ -332,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0733-flood-fill](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0733-flood-fill) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [1020-number-of-enclaves](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1020-number-of-enclaves) |
 ## Binary Tree
 |  |
 | ------- |
@@ -364,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0733-flood-fill](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0733-flood-fill) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [1020-number-of-enclaves](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1020-number-of-enclaves) |
 ## DP on Trees
 |  |
 | ------- |
@@ -407,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0547-number-of-provinces) |
+| [1020-number-of-enclaves](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1020-number-of-enclaves) |
 ## Graph Theory
 |  |
 | ------- |
@@ -416,4 +420,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/akshatyadav08/LeetCode-DSA-Solutions/tree/master/1020-number-of-enclaves) |
 <!---LeetCode Topics End-->
